@@ -1,7 +1,7 @@
 ---
 title: Rclone
 ---
-
+Rclone is a command-line program to manage files on cloud storage. It supports various cloud storage providers, including Google Drive and Microsoft OneDrive. This guide focuses on setting up Rclone to connect to cloud storage from Wulver without a GUI (Graphical User Interface), often referred to as a headless setup.
 
 ## Availability
 
@@ -16,8 +16,6 @@ title: Rclone
     ```
 
 ## Configuring Rclone
-
-Rclone is a command-line program to manage files on cloud storage. It supports various cloud storage providers, including Google Drive and Microsoft OneDrive. This guide focuses on setting up Rclone to connect to cloud storage from Wulver without a GUI (Graphical User Interface), often referred to as a headless setup.
 
 Select your cloud storage provider below. The setup is similar for both: log in with an SSH tunnel, load the module, run the configuration wizard, and authorize Rclone in your web browser.
 
